@@ -64,9 +64,7 @@ Proyecto Integrador:
 
 Todas los datos en un inicio son String
 
-
-
-![](https://github.com/Amonint/PROYECTOIG/blob/main/image.png)
+![image](https://user-images.githubusercontent.com/92592810/210885079-bf7fb0cf-fd6f-493b-8c7a-d8eeabe13955.png)
 
 
 4. Distribución de frecuencias 
