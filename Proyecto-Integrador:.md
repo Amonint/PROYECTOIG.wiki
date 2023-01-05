@@ -36,7 +36,7 @@ Proyecto Integrador:
 
 
 * budget: numerico
-* genre: texto
+* genero: texto
 * homepage: texto
 * id: numerico
 * keywords: texto
