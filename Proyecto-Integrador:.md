@@ -38,7 +38,7 @@ Proyecto Integrador:
 * budget: numerico
 * genre:texto
 * homepage:texto
-* id:texto
+* id:numerico
 * keywords:texto
 * original_language=texto
 * original_title=texto
