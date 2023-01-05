@@ -2,7 +2,7 @@ Proyecto Integrador:
 ----------------------------REALIZADO POR:-----------------------------------------
 
 * Camilo López
-* Jhandry Solorzano
+* Jhandry Solórzano
 * Abraham Ayala
 
 
