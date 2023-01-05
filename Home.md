@@ -1,5 +1,5 @@
 Proyecto Integrador:
-Tabla de datos:
+1. Tabla de datos:
 * index:Cantidad de valores=4803
 * budget: cantidad de valores=436
 * genre:cantidad de valores=1169
@@ -23,7 +23,7 @@ Tabla de datos:
 * cast:cantidad devalores 4742
 * crew:cantidad de valores 4776
 * director: cantidad de valores 2350
-Analisis de columnas:
+2. Analisis de columnas:
 * budget: numerico
 * genre:texto
 * homepage:texto
@@ -49,9 +49,9 @@ Analisis de columnas:
 * director: texto
 * parsing errors: espacios en blanco 4797 
 
- Analisis Exploratorio completo:
+ 3. Análisis Exploratorio completo:
 
-
+![](https://github.com/Amonint/PROYECTOIG/blob/main/image.png)
 
 
 
