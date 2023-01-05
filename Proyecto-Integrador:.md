@@ -62,6 +62,8 @@ Proyecto Integrador:
 
  3. Análisis Exploratorio completo:
 
+Todas los datos en un inicio son String
+
 ![](https://github.com/Amonint/PROYECTOIG/blob/main/image.png)
 
 
