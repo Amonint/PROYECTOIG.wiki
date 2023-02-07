@@ -33,32 +33,32 @@
 * director: Cantidad de valores = 2350
 
 
-## 2. Analisis de columnas:
+## 2. Análisis de columnas:
 
-* budget: numerico
-* genero: texto
-* homepage: texto
-* id: numerico
-* keywords: texto
-* original_language= texto
-* original_title= texto
-* overview: texto
-* popularity: texto
-* production_countries: json
-* production_companies: json
-* release_date numerico
-* revenue: numerico
-* runtime: numerico
-* spoken_languages: json
+* budget = numérico
+* genero = texto
+* homepage = texto
+* id = numérico
+* keywords = texto
+* original_language = texto
+* original_title = texto
+* overview = texto
+* popularity = texto
+* production_countries = json
+* production_companies = json
+* release_date = numérico
+* revenue = numérico
+* runtime = numérico
+* spoken_languages = json
 * status: texto
-* tagline: texto
-* title: texto
-* vote_average numerico
-* vote_count:numerico
-* cast: texto
-* crew: json
-* director: texto
-* parsing errors: espacios en blanco 4797 
+* tagline = texto
+* title = texto
+* vote_average = numérico
+* vote_count = numérico
+* cast = texto
+* crew = json
+* director = texto
+* parsing errors = espacios en blanco 4797 
 
 ## 3. Análisis Exploratorio completo:
 
