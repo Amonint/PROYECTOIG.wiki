@@ -14,9 +14,9 @@
 * homepage: Cantidad de valores = 1169
 * id: Cantidad de valores = 4803 (todos tienen un id se asigna para reconocerlos)
 * keywords: Cantidad de valores = 4220
-* original_language = Cantidad de valores = 37 (ingles es el idioma mas recurrente)
-* original_title= Cantidad de valores = 4801
-* overview:= Cantidad de valores 4800 = (espacio en blanco 4)
+* original_language: Cantidad de valores = 37 (ingles es el idioma mas recurrente)
+* original_title: Cantidad de valores = 4801
+* overview: Cantidad de valores 4800 = (espacio en blanco 4)
 * popularity: Cantidad de valores = 4802
 * production_companies: Cantidad de valores = 3697
 * release_date: Cantidad de valores = 3281
