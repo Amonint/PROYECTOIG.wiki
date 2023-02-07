@@ -1,39 +1,39 @@
-Proyecto Integrador:
-----------------------------REALIZADO POR:-----------------------------------------
+# Proyecto Integrador
+
+## Integrantes:
 
 * Camilo López
 * Jhandry Solórzano
 * Abraham Ayala
 
 
-1. Tabla de datos:
-* index: Cantidad de valores=4803
-* budget: Cantidad de valores=436
-* genre: Cantidad de valores=1169
-* homepage: Cantidad de valores=1169
-* id: Cantidad de valores=4803 todos tienen un id se asigna para reconocerlos
-* keywords: Cantidad de valores=4220
-* original_language= 37 ingles es el idioma mas recurrente
-* original_title= Cantidad de valores 4801
-* overview:= Cantidad de valores 4800 espacio en blanco 4
-* popularity: Cantidad de valores=4802
-* production_companies: Cantidad de valores 3697
-* release_date cantidad de valores:3281
-* revenue: Cantidad de valores 3297
-* runtime: Cantidad de valores:157
-* spoken_languages: Cantidad de valores:544
-* status: Cantidad de valores3
-* tagline: Cantidad de valores 3945
-* title:cantidad devalores 4800
-* vote_average cantidad devalores 71
-* vote_count:cantidad devalores 1609
-* cast:cantidad devalores 4742
-* crew:cantidad de valores 4776
-* director: cantidad de valores 2350
+## 1. Tabla de datos:
+* index: Cantidad de valores = 4803
+* budget: Cantidad de valores = 436
+* genre: Cantidad de valores = 1169
+* homepage: Cantidad de valores = 1169
+* id: Cantidad de valores = 4803 (todos tienen un id se asigna para reconocerlos)
+* keywords: Cantidad de valores = 4220
+* original_language = Cantidad de valores = 37 (ingles es el idioma mas recurrente)
+* original_title= Cantidad de valores = 4801
+* overview:= Cantidad de valores 4800 = (espacio en blanco 4)
+* popularity: Cantidad de valores = 4802
+* production_companies: Cantidad de valores = 3697
+* release_date: Cantidad de valores = 3281
+* revenue: Cantidad de valores = 3297
+* runtime: Cantidad de valores = 157
+* spoken_languages: Cantidad de valores = 544
+* status: Cantidad de valores = 3
+* tagline: Cantidad de valores = 3945
+* title: Cantidad de valores = 4800
+* vote_average: Cantidad de valores = 71
+* vote_count: Cantidad de valores = 1609
+* cast: Cantidad de valores = 4742
+* crew: Cantidad de valores = 4776
+* director: Cantidad de valores = 2350
 
 
-2. Analisis de columnas:
-
+## 2. Analisis de columnas:
 
 * budget: numerico
 * genero: texto
@@ -60,7 +60,7 @@ Proyecto Integrador:
 * director: texto
 * parsing errors: espacios en blanco 4797 
 
- 3. Análisis Exploratorio completo:
+## 3. Análisis Exploratorio completo:
 
 El análisis Exploratorio se realizo mediante codificación usando diferentes funciones que vimos a lo largo del ciclo, como muestra de una ellas aquí tenemos el análisis de la columna "Budget", esta columna contiene los datos del presupuesto ocupado en las diferentes pelicular, cuenta con un valor de 436
 
@@ -130,7 +130,7 @@ def actorsNames(dataRaw: String): Option[String] = {
     .map(data => data.as[String])
 ```
 
-4. Distribución de frecuencias 
+## 4. Distribución de frecuencias 
 
 
 
