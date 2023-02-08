@@ -32,62 +32,9 @@
 |vote_count|Entero   |1609   |Conteo de votos    |
 |cast|Texto-Json   |4742   |Casting de las películas   |
 |crew|Texto-Json   |4776   |Resumen de director, actores, productores y demas   |
-|director|Texto   |2350   |Director de la pelicula   |
+|director|Texto   |2350   |Director de la película   |
 
-
-* index: Cantidad de valores = 4803
-* budget: Cantidad de valores = 436
-* genre: Cantidad de valores = 1169
-* homepage: Cantidad de valores = 1169
-* id: Cantidad de valores = 4803 (todos tienen un id se asigna para reconocerlos)
-* keywords: Cantidad de valores = 4220
-* original_language: Cantidad de valores = 37 (ingles es el idioma mas recurrente)
-* original_title: Cantidad de valores = 4801
-* overview: Cantidad de valores 4800 = (espacio en blanco 4)
-* popularity: Cantidad de valores = 4802
-* production_companies: Cantidad de valores = 3697
-* release_date: Cantidad de valores = 3281
-* revenue: Cantidad de valores = 3297
-* runtime: Cantidad de valores = 157
-* spoken_languages: Cantidad de valores = 544
-* status: Cantidad de valores = 3
-* tagline: Cantidad de valores = 3945
-* title: Cantidad de valores = 4800
-* vote_average: Cantidad de valores = 71
-* vote_count: Cantidad de valores = 1609
-* cast: Cantidad de valores = 4742
-* crew: Cantidad de valores = 4776
-* director: Cantidad de valores = 2350
-
-
-## 2. Análisis de columnas:
-
-* budget = numérico
-* genero = texto
-* homepage = texto
-* id = numérico
-* keywords = texto
-* original_language = texto
-* original_title = texto
-* overview = texto
-* popularity = texto
-* production_countries = json
-* production_companies = json
-* release_date = numérico
-* revenue = numérico
-* runtime = numérico
-* spoken_languages = json
-* status: texto
-* tagline = texto
-* title = texto
-* vote_average = numérico
-* vote_count = numérico
-* cast = texto
-* crew = json
-* director = texto
-* parsing errors = espacios en blanco 4797 
-
-## 3. Análisis Exploratorio completo:
+## 2. Análisis Exploratorio completo:
 
 El análisis Exploratorio se realizo mediante codificación usando diferentes funciones que vimos a lo largo del ciclo, como muestra de una ellas aquí tenemos el análisis de la columna "Budget", esta columna contiene los datos del presupuesto ocupado en las diferentes pelicular, cuenta con un valor de 436
 
@@ -160,7 +107,7 @@ def actorsNames(dataRaw: String): Option[String] = {
     .map(data => data.as[String])
 ```
 
-## 4. Distribución de frecuencias 
+## 3. Distribución de frecuencias 
 
 ### Tabla con los datos del Status. 
 ![Status](https://user-images.githubusercontent.com/92592810/217130198-68ddeeda-f72c-4ed8-a9db-90c2e85ba29b.jpg)
