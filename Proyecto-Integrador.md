@@ -7,6 +7,33 @@
 * Abraham Ayala
 
 
+|Datos|Tipo de dato|Cantidad de valores|Contenido|
+|---|---|---|---|
+|index|Entero   |   |   |
+|budget|Entero   |   |   |
+|genre|Texto   |   |   |
+|homepage|Texto   |   |   |
+|id|Entero   |   |   |
+|keywords|Texto   |   |   |
+|original_language|Texto   |   |   |
+|original_title|Texto   |   |   |
+|overview|Texto   |   |   |
+|popularity|Real   |   |   |
+|production_companies|Texto-Json   |   |   |
+|production_countries|Texto-Json   |   |   |
+|release_date|Entero-date   |   |   |
+|revenue|Entero   |   |   |
+|runtime|Real   |   |   |
+|spoken_languages|Texto-Json   |   |   |
+|status|Texto   |   |   |
+|tagline|Texto   |   |   |
+|title|Texto   |   |   |
+|vote_average|Real   |   |   |
+|vote_count|Entero   |   |   |
+|cast|Texto-Json   |   |   |
+|crew|Texto-Json   |   |   |
+|director|Texto   |   |   |
+
 ## 1. Tabla de datos:
 * index: Cantidad de valores = 4803
 * budget: Cantidad de valores = 436
@@ -161,3 +188,4 @@ def actorsNames(dataRaw: String): Option[String] = {
 
 ### Tabla con los datos de los años de lanzamientos. 
 ![años de lanzamiento](https://user-images.githubusercontent.com/92592810/217130800-94807dc5-1479-48e8-a756-c4ae0ce4af26.jpg)
+
