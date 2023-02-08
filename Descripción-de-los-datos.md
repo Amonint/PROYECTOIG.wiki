@@ -28,5 +28,9 @@
 |crew|Texto-Json   |4776   |Resumen de director, actores, productores y demas   |
 |director|Texto   |2350   |Director de la película   |
 
+Podemos evidenciar que esta base de datos contiene varios tipo de elementos, unos mas fácil de tratar y otros con un nivel mas alto de complejidad. Esta misma como vemos contiene datos entero, reales y de tipo texto que este ultimo se divide en dos, texto normal y texto tipo Json. 
+
+El texto tipo Json en un columna de caracteres que contiene mucha información compilada en una sola, es decir, comprime datos que pueden relacionarse en una sola columna para a nivel visual la tabla no se vea tan grande. 
+
 
 
