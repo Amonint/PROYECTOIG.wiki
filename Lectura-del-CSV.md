@@ -22,5 +22,20 @@ Este mismo va a ser dónde trabajamos.
 
 3.Agregamos las dependencias en build.sbt
 
-
 ![image](https://user-images.githubusercontent.com/92592810/217674361-c6c66fb4-7f96-45f3-96c2-653f1a18dd3c.png)
+
+Una ves agreguemos las dependencias tenemos que darle a actualizar para que se descargen y agreguen a nuestro proyecto. 
+
+4. Luego en el Main tenemos que hacer los imports. 
+
+```Scala
+import com.github.tototoshi.csv._
+import java.io.File
+```
+5. Agregamos las siguientes líneas de código que nos van a permitir leer el CSV.
+```Scala
+val reader = CSVReader.open(new File("<ruta del archivo>/nombre del archivo con el .csv"))
+val data = reader.allWithHeaders()
+reader.close()
+```
+Siguiendo estos pasos ya podremos leer el CSV 
