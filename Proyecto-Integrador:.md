@@ -71,6 +71,9 @@ El análisis Exploratorio se realizo mediante codificación usando diferentes fu
   val PromBudget = budget.sum.toDouble / budget.size
   val maxBudget = budget.max
 ```
+
+## Limpieza de datos columna Json 
+
 Para las columnas que cuentan con información tipo JSon se le debe dar un tratamiento diferente, en el caso de la columna "Crew" primero tenemos que limpiar para que al momento de compilar no nos salte un erros.
 
 A continuación tenemos una función que los datos de errores de la columna y los usas para tratar de limpiar la mayoría de datos
